@@ -3,6 +3,7 @@
 ```
 library(N2H4)
 library(httr)
+library(dplyr)
 
 # 메인 카테고리 id 가져옵니다.
 cate<-getMainCategory()
@@ -20,25 +21,6 @@ endDate<-"20160101"
 
 strTime<-Sys.time()
 midTime<-Sys.time()
-
-# Main카테고리벡터, 세부카테고리벡터, 시작날짜, 종료날짜, 페이지벡터로 URL 생성하는 함수입니다.
-setUrls <- function(sid1_vec, sid2_vec, strDate, endDate, page_vec=NA){
-  url_list <- expand.grid(sid1_vec, sid2_vec, strDate:endDate, page_vec, stringsAsFactors=FALSE)
-  colnames(url_list) <- c("sid1", "sid2", "date", "pageNum")
-  url_list <- apply(url_list, 1, as.list)
-  url_list <- lapply(url_list, function(x){
-    pageUrl <- parse_url("http://news.naver.com/main/list.nhn")
-    if(is.na(x$page)){
-      pageUrl$query <- list(sid1=x$sid1, sid2=x$sid2, mid="shm", mode="LS2D", date=x$date)
-    } else {
-      pageUrl$query <- list(sid1=x$sid1, sid2=x$sid2, mid="shm", mode="LS2D", date=x$date, page=x$pageNum)
-    }
-    x$pageUrl <- build_url(pageUrl)
-    return(x)
-  })
-  return(url_list)
-}
-
 
 # 주어진 조건 값들의 모든 조합을 고려한 pageUrl을 생성합니다. (sid1 x sid2 x date)
 urls <- setUrls(tcate, tscate, strDate, endDate)
