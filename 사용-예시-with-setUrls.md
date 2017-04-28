@@ -1,3 +1,6 @@
+[여기](https://github.com/forkonlp/N2H4/issues/17)에서 [howdark](https://github.com/howdark)님이 제안하신 setUrls 코드를 반영한 수집 코드 예시입니다. howdark님이 예시 코드도 제공해주셨고 아래와 같습니다. 감사합니다.
+
+```
 library(N2H4)
 library(httr)
 
@@ -87,3 +90,4 @@ for (url in sub_urls){
   # 가져온 뉴스들(보통 한 페이지에 20개의 뉴스가 있습니다.)을 csv 형태로 저장합니다.
   write.csv(newsData, file=paste0("./data/news",url$sid1,"_",url$sid2,"_",url$date,"_",url$pageNum,".csv"),row.names = F)
 }
+```
