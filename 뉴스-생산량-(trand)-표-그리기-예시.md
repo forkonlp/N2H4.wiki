@@ -18,5 +18,5 @@ for(q in qs){
 }
 
 ggplot(dat,aes(x=date,y=cnt,group=q,color=q)) + geom_line()
-
 ```
+![](https://scontent-lax3-1.xx.fbcdn.net/v/t31.0-8/18193392_1502820453091131_1603283876413964949_o.jpg?oh=dd1de63f16cef1ce546989ab423b94b4&oe=59769BC1)
