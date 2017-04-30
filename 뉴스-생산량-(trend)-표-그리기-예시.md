@@ -13,7 +13,7 @@ qs<-c("문재인","홍준표","안철수","유승민","심상정")
 dat<-c()
 for(q in qs){
   print(q)
-  tem <- getNewsTrand(q,strDate,endDate)
+  tem <- getNewsTrend(q,strDate,endDate)
   dat<-rbind(dat,cbind(data.frame(q=q,tem))
 }
 
