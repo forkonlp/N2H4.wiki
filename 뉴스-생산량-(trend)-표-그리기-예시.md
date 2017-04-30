@@ -1,6 +1,6 @@
 ```
 if (!require("devtools")) install.packages("devtools")
-devtools::install_github("mrchypark/N2H4")
+devtools::install_github("forkonlp/N2H4")
 library(N2H4)
 if (!require("ggplot2")) install.packages("ggplot2")
 library(ggplot2)
