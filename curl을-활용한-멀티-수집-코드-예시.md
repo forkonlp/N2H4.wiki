@@ -31,7 +31,7 @@ for(i in 1:length(subcate)){
 }
 
 strDate<-as.Date("2017-04-30")
-endDate<-as.Date("2010-01-01")
+endDate<-as.Date("2017-01-01")
 
 strTime<-Sys.time()
 midTime<-Sys.time()
