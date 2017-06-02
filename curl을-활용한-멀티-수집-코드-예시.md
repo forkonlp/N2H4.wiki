@@ -1,7 +1,7 @@
-curl에 ₩multi_run()₩ 함수를 이용해서 좀 수집을 빠르게 하는 코드로 변경해 봤습니다. 안타깝게도 또 카테고리입니다....
+curl에 `multi_run()` 함수를 이용해서 좀 수집을 빠르게 하는 코드로 변경해 봤습니다. 안타깝게도 또 카테고리입니다....
 키워드 부분은 제가 네이버 서비스 자체를 좀 따져봐야 될게 좀 있어서 시간을 내서 한 번 보겠습니다. 감사합니다.
 
-₩₩₩
+```
 install.packages("selectr")
 library(selectr)
 library(curl)
@@ -88,4 +88,4 @@ for (date in strDate:endDate){
     }
   }
 }
-₩₩₩
+```
