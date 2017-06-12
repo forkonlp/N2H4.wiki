@@ -14,7 +14,7 @@ dat<-c()
 for(q in qs){
   print(q)
   tem <- getNewsTrend(q,strDate,endDate)
-  dat<-rbind(dat,cbind(data.frame(q=q,tem))
+  dat<-rbind(dat,cbind(data.frame(q=q,tem)))
 }
 
 ggplot(dat,aes(x=date,y=cnt,group=q,color=q)) + geom_line()
